@@ -33,8 +33,8 @@ What to read from it:
 - The loss is not always symmetric. On the two MERFISH samples MMD is best when the prediction is slightly
   deeper than the truth (ratio 1.3 to 2) and gets worse quickly when it is shallower. On T1 the DE score
   collapses when the prediction is too deep (0.45 at equal depth, 0.20 at 3x, below zero at 5x).
-- The spatial metrics (shape, occupancy, scale) do not move at all. Depth affects expression metrics only.
-  The full tables for every metric are in `results/depth_sweep.txt`.
+- The purely spatial metrics (shape, occupancy, scale) do not move at all. The neighbourhood metric does,
+  because it also uses expression. The full tables for every metric are in `results/depth_sweep.txt`.
 
 ### The same thing on the real leaderboard
 
