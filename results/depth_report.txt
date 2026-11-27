@@ -1,0 +1,7 @@
+file                                       cells  genes  median depth      10%      90%
+sample_8.5.h5ad                              150  32285         10771     6688    22390
+sample_9.5.h5ad                              150  32285         11466     6164    21470
+sample_heart_9.25.h5ad                       150    500   not integer counts under log1p normalisation; depth cannot be read
+sample_heart_9.5.h5ad                        150    500            69       39      155
+sample_mab21l2_ko.h5ad                       150    500           102       43      289
+sample_wt.h5ad                               150    500            75       38      153
